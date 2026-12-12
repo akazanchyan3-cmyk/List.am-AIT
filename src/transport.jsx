@@ -1,0 +1,1 @@
+﻿export default function Transport() { return (<div style={{ border: '1px solid #ccc', padding: '14px', margin: '10px 0', borderRadius: '8px' }}><h2>Տրանսպորտ</h2><p>Պատասխանատու՝ <b>Ogsen</b></p></div>); }

@@ -1,0 +1,1 @@
+﻿export default function Carayutyunner() { return (<div style={{ border: '1px solid #ccc', padding: '14px', margin: '10px 0', borderRadius: '8px' }}><h2>Ծառայություններ</h2><p>Պատասխանատու՝ <b>Sona</b></p></div>); }

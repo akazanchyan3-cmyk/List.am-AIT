@@ -1,0 +1,1 @@
+﻿export default function Biznes() { return (<div style={{ border: '1px solid #ccc', padding: '14px', margin: '10px 0', borderRadius: '8px' }}><h2>Բիզնես և սարքավորումներ</h2><p>Պատասխանատու՝ <b>Hayk</b></p></div>); }

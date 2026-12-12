@@ -1,0 +1,1 @@
+﻿export default function TunEvAygi() { return (<div style={{ border: '1px solid #ccc', padding: '14px', margin: '10px 0', borderRadius: '8px' }}><h2>Տուն և այգի</h2><p>Պատասխանատու՝ <b>Vital</b></p></div>); }

@@ -1,0 +1,1 @@
+﻿export default function Kendaniner() { return (<div style={{ border: '1px solid #ccc', padding: '14px', margin: '10px 0', borderRadius: '8px' }}><h2>Կենդանիներ</h2><p>Պատասխանատու՝ <b>Gor</b></p></div>); }

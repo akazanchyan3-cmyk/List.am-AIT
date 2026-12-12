@@ -1,0 +1,1 @@
+﻿export default function Pahestamasner() { return (<div style={{ border: '1px solid #ccc', padding: '14px', margin: '10px 0', borderRadius: '8px' }}><h2>Պահեստամասեր և աքսեսուարներ</h2><p>Պատասխանատու՝ <b>Rub</b></p></div>); }
